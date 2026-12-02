@@ -1,0 +1,40 @@
+name: Study reminders
+
+on:
+  schedule:
+    # Times are UTC. Austin is UTC-6 in December. GitHub can run these 5-30 min late.
+    - cron: "23 18 * * *"   # ~12:23 PM Austin: today's plan
+    - cron: "7 1 * * *"     # ~7:07 PM Austin: halfway check
+    - cron: "29 5 * * *"    # ~11:29 PM Austin: "you still have to finish ___ bro"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Which reminder (auto = based on the current time)"
+        type: choice
+        default: auto
+        options: [auto, morning, evening, late]
+      date:
+        description: "Pretend it's this date, e.g. 2026-12-02 (blank = today)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send reminder
+        run: python3 scripts/remind.py
+        env:
+          SLOT: ${{ inputs.slot }}
+          FAKE_DATE: ${{ inputs.date }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          TWILIO_SID: ${{ secrets.TWILIO_SID }}
+          TWILIO_TOKEN: ${{ secrets.TWILIO_TOKEN }}
+          TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
+          SMS_TO: ${{ secrets.SMS_TO }}

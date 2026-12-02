@@ -1,0 +1,961 @@
+{
+ "title": "Finals Plan",
+ "timezone": "America/Chicago",
+ "courses": {
+  "fin367": {
+   "name": "FIN 367",
+   "full": "Investments · final Fri 7 PM"
+  },
+  "fin374c": {
+   "name": "FIN 374C",
+   "full": "Valuation · Ch 10–12 left"
+  },
+  "acc326": {
+   "name": "ACC 326",
+   "full": "Intermediate Accounting"
+  },
+  "re358": {
+   "name": "RE 358",
+   "full": "Real Estate · Quiz 4, 5, 5B"
+  },
+  "other": {
+   "name": "Admin",
+   "full": "Admin"
+  },
+  "sweep": {
+   "name": "Sweep",
+   "full": "Parking-lot sweep"
+  }
+ },
+ "exams": [
+  {
+   "course": "fin374c",
+   "date": "2026-12-07",
+   "label": "FIN 374C Exam II",
+   "when": "Mon 12/7 · 3:30–4:45 PM · GSB 2.122"
+  },
+  {
+   "course": "re358",
+   "date": "2026-12-10",
+   "label": "RE 358 Final",
+   "when": "Thu 12/10 · 12–3 PM · GSB 3.130 / 3.138"
+  },
+  {
+   "course": "acc326",
+   "date": "2026-12-11",
+   "label": "ACC 326 Final",
+   "when": "Fri 12/11 · 3:30–6:30 PM · UTC 4.102/4.104/4.110"
+  },
+  {
+   "course": "fin367",
+   "date": "2026-12-11",
+   "label": "FIN 367 Final",
+   "when": "Fri 12/11 · 7–10 PM · room TBA",
+   "must": true
+  }
+ ],
+ "rules": [
+  "One day per chapter. Start each FIN 374C day with a 15-minute concept check on yesterday's chapter (say the big ideas out loud, no notes), then move on.",
+  "25-minute rule: if you've been stuck on one concept for 25 minutes, hit Park, write the question down, and move on.",
+  "Every block has an end time. When it hits, stop. Whatever's left goes to the parking lot.",
+  "FIN 367: work from your actual exams. For each miss, read the solution, cover it, redo it, and write one sentence on why the right answer is right.",
+  "Explain it like you're 8. If you can't say it simply, that's the part to rewrite."
+ ],
+ "diagnostic": {
+  "course": "fin367",
+  "target": "Need 70%+. On a midterm-style 30-question exam that's 21 right, which is exactly what you got on Exam 3. You're trending up: 15 → 18 → 21 correct.",
+  "policy": "The final replaces your lowest midterm (Exam 1, 60/120) if that helps, so it effectively counts twice.",
+  "exams": [
+   {
+    "label": "Exam 1",
+    "version": "A",
+    "score": 60,
+    "mean": 93.4,
+    "sd": 16.0,
+    "note": "The real problem: 33 points under the mean.",
+    "topics": [
+     {
+      "name": "Harvard Management Co. case",
+      "asked": [
+       19,
+       20,
+       21
+      ],
+      "missed": [
+       19,
+       20,
+       21
+      ]
+     },
+     {
+      "name": "Returns, rates & inflation (Ch 5)",
+      "asked": [
+       1,
+       5,
+       6,
+       7,
+       9
+      ],
+      "missed": [
+       1,
+       6,
+       7
+      ]
+     },
+     {
+      "name": "CAPM & SML alpha (Ch 9)",
+      "asked": [
+       26,
+       27,
+       28,
+       29,
+       30
+      ],
+      "missed": [
+       26,
+       29,
+       30
+      ]
+     },
+     {
+      "name": "Asset classes, taxes, securitization (Ch 2)",
+      "asked": [
+       2,
+       3,
+       4
+      ],
+      "missed": [
+       2,
+       4
+      ]
+     },
+     {
+      "name": "Risk aversion & utility (Ch 6)",
+      "asked": [
+       8,
+       10,
+       11,
+       12,
+       17,
+       22,
+       25
+      ],
+      "missed": [
+       8,
+       25
+      ]
+     },
+     {
+      "name": "Separation & tangency (Ch 7)",
+      "asked": [
+       16,
+       23
+      ],
+      "missed": [
+       23
+      ]
+     },
+     {
+      "name": "Diversification & portfolio math (Ch 7)",
+      "asked": [
+       13,
+       14,
+       15,
+       18,
+       24
+      ],
+      "missed": [
+       15
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Exam 2",
+    "version": "A",
+    "score": 72,
+    "mean": 78.5,
+    "sd": 19.9,
+    "note": "Highest curve of the three; Q10–11 were dropped (full credit).",
+    "topics": [
+     {
+      "name": "Arbitrage & state prices",
+      "asked": [
+       15,
+       16,
+       17,
+       18,
+       19
+      ],
+      "missed": [
+       15,
+       16,
+       19
+      ]
+     },
+     {
+      "name": "Bonds (Ch 14–16)",
+      "asked": [
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ],
+      "missed": [
+       21,
+       22,
+       23,
+       27
+      ]
+     },
+     {
+      "name": "Fama-French & multifactor (Ch 10, 13)",
+      "asked": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       13
+      ],
+      "missed": [
+       7,
+       9,
+       13
+      ]
+     },
+     {
+      "name": "DFA case",
+      "asked": [
+       12
+      ],
+      "missed": [
+       12
+      ]
+     },
+     {
+      "name": "Behavioral finance (Ch 12)",
+      "asked": [
+       14
+      ],
+      "missed": [
+       14
+      ]
+     },
+     {
+      "name": "Efficient markets (Ch 11)",
+      "asked": [
+       1,
+       2,
+       4
+      ],
+      "missed": []
+     },
+     {
+      "name": "CAPM alpha & regressions",
+      "asked": [
+       3,
+       5
+      ],
+      "missed": []
+     }
+    ]
+   },
+   {
+    "label": "Exam 3",
+    "version": "A",
+    "score": 84,
+    "mean": 90.8,
+    "sd": 18.8,
+    "topics": [
+     {
+      "name": "Option valuation (Ch 21)",
+      "asked": [
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24
+      ],
+      "missed": [
+       16,
+       17,
+       18,
+       22
+      ]
+     },
+     {
+      "name": "Funds, fees, hedge funds (Ch 4)",
+      "asked": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "missed": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "name": "Trading & order book (Ch 3)",
+      "asked": [
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "missed": [
+       9
+      ]
+     },
+     {
+      "name": "Futures & hedging (Ch 22)",
+      "asked": [
+       25,
+       26,
+       27,
+       28
+      ],
+      "missed": [
+       27
+      ]
+     },
+     {
+      "name": "Option payoffs & strategies (Ch 20)",
+      "asked": [
+       10,
+       11,
+       12,
+       13,
+       14
+      ],
+      "missed": []
+     },
+     {
+      "name": "Crypto (Griffin)",
+      "asked": [
+       29,
+       30
+      ],
+      "missed": []
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Exam 1 misses cluster in first-week basics: 5 of 8 on Ch 2 & 5 (TIPS, taxes, securitization, EAR/APR, excess returns) plus all 3 Harvard questions. That's 32 points from material you can lock in tonight.",
+   "Exams 2 and 3 were within half a standard deviation of the mean, and your bond and option-payoff math held up. Fix the specific misses there; don't re-learn whole chapters.",
+   "The final also covers Ch 24 (performance evaluation) and Case 3, which weren't on any midterm. Both are scheduled Tue 12/8."
+  ]
+ },
+ "days": [
+  {
+   "date": "2026-12-01",
+   "note": "Tonight: the ACC session already on your calendar, then FIN 367 quick wins.",
+   "blocks": [
+    {
+     "id": "m01-acc-s3",
+     "time": "10:45 PM–12:15 AM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 3: derivatives practice",
+     "detail": "Ch 19 P 1, 4, 5 + journal entries for fair value vs. cash flow hedges."
+    },
+    {
+     "id": "m01-367-basics",
+     "time": "12:30–2:00 AM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Exam 1 quick wins: Ch 2 & 5 basics + Harvard (Q1, 2, 4, 6, 7, 19–21)",
+     "detail": "Q1 breakeven inflation ≈ Treasury yield − TIPS yield = 3.06%. Q2 Treasuries: exempt from state tax, not federal; munis: exempt from federal (and in-state). Q4 securitization frees bank capital, gives direct access, can lower mortgage costs, but does NOT remove credit risk (a, c, d). Q6 EAR = 1.025⁴ − 1 = 10.38%, APR = 4 × 2.5% = 10%. Q7 excess returns are NOT always positive. Harvard: policy portfolio = asset allocation; hybrid model = internal + external managers; concern = too illiquid. Make flashcards for the case."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "note": "FIN 374C HW 10 due 3:30 PM.",
+   "blocks": [
+    {
+     "id": "m02-acc-oh",
+     "kind": "class",
+     "time": "11:00 AM–12:00 PM",
+     "course": "acc326",
+     "title": "Office hours (Prof. Smith): ask about the OTE",
+     "detail": "Ask whether using your one-time exception on ACC 326 makes sense, and the deadline. Bring derivatives (Ch 19) and leases (Ch 13) questions too, in case you're staying in."
+    },
+    {
+     "id": "m02-re-q4",
+     "time": "12:30–1:30 PM",
+     "course": "re358",
+     "hours": 1,
+     "title": "Quiz 4: flashcards + math",
+     "detail": "Flashcard every conceptual question (he asks them nearly word for word). Redo each math question on a blank page."
+    },
+    {
+     "id": "m02-374-hw10",
+     "time": "1:45–3:15 PM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Finish + submit HW 10: Options #2 (due 3:30)",
+     "detail": "Already in? Check it off."
+    },
+    {
+     "id": "m02-367-ch67",
+     "time": "4:00–6:00 PM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Exam 1: risk aversion, diversification, tangency (Q8, 15, 23, 25)",
+     "detail": "Q8: taking a positive-expected-value gamble (+$500) doesn't reveal risk attitude → can't tell. Q15: with many assets, firm risk washes out, so variance → the average covariance. Q23: only an input change like the risk-free rate changes the tangency mix; risk aversion just changes how much of it you hold. Q25: read y and σ off the graph and solve y* = (E[rT] − rf)/(A·σT²) for A. Then quickly redo Q12–14 and Q22 (you got these) to stay sharp."
+    },
+    {
+     "id": "m02-374-ch10",
+     "time": "8:00–9:30 PM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Ch 10",
+     "detail": "15-minute concept check on Ch 9 first. Then Ch 10: read it, rewrite the notes in plain words."
+    },
+    {
+     "id": "m02-acc-s4",
+     "time": "9:45–11:15 PM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 4: leases",
+     "detail": "Ch 13 (pp. 13.1–13.44): finance vs. operating, lessee entries."
+    },
+    {
+     "id": "m02-acc-s5",
+     "time": "11:30 PM–12:30 AM",
+     "course": "acc326",
+     "hours": 1,
+     "title": "Session 5: lease problems",
+     "detail": "Ch 13 E 3–5, P 1, 3, 4."
+    },
+    {
+     "id": "m02-374-ch10b",
+     "time": "12:45–1:45 AM",
+     "course": "fin374c",
+     "hours": 1,
+     "title": "Ch 10 problems + 5 concept questions",
+     "detail": "End-of-chapter problems, then write 5 concept questions with one-sentence answers. Exam I points went on concepts, not math."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "blocks": [
+    {
+     "id": "m03-367-capm",
+     "time": "12:00–2:30 PM",
+     "course": "fin367",
+     "hours": 2.5,
+     "title": "Exam 1: CAPM + index model (Q26, 29, 30)",
+     "detail": "Alpha = actual E[r] − [rf + β(E[rM] − rf)]. Q26: 11 − (3 + 1.3×7) = −1.1%. Q30: read β and return off the graph, same formula. Q29: holding the index is optimal if the CAPM is true (market = tangency). Then Ch 8 index model: alpha, beta, systematic vs firm-specific variance, R². Redo HW 3."
+    },
+    {
+     "id": "m03-re-q5",
+     "time": "2:45–3:45 PM",
+     "course": "re358",
+     "hours": 1,
+     "title": "Quiz 5: flashcards + math",
+     "detail": "Same drill as Quiz 4."
+    },
+    {
+     "id": "m03-acc-s6",
+     "time": "4:00–5:30 PM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 6: HW 7 pt 1 (intercorporate investments)",
+     "detail": "Topic 12 (Ch 17). Handwritten."
+    },
+    {
+     "id": "m03-374-ch11",
+     "time": "7:30–9:00 PM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Ch 11",
+     "detail": "15-minute concept check on Ch 10 first. Then read Ch 11 and rewrite the notes in plain words."
+    },
+    {
+     "id": "m03-acc-s7",
+     "time": "9:15–10:45 PM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 7: HW 7 pt 2 (acquisitions + pro formas)",
+     "detail": "Topic 13."
+    },
+    {
+     "id": "m03-re-5b",
+     "time": "11:00–11:30 PM",
+     "course": "re358",
+     "hours": 0.5,
+     "title": "Take Canvas Quiz 5B + flashcard it",
+     "detail": "Due Friday; you'll be asleep Friday morning, so do it tonight."
+    },
+    {
+     "id": "m03-374-ch11b",
+     "time": "11:45 PM–1:15 AM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Ch 11 problems + 5 concept questions",
+     "detail": "End-of-chapter problems, then 5 concept questions with one-sentence answers."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Deadline day: ACC regrade (noon), ACC HW 7 (8 PM).",
+   "blocks": [
+    {
+     "id": "m04-acc-regrade",
+     "time": "By 12:00 PM",
+     "course": "acc326",
+     "hours": 0.25,
+     "title": "Exam 2 regrade request (if you want one)",
+     "detail": "Due noon."
+    },
+    {
+     "id": "m04-acc-s8",
+     "time": "12:30–2:00 PM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 8: finish + submit HW 7",
+     "detail": "Scan + submit; Canvas says 8 PM, syllabus says 5 PM, so submit by 5."
+    },
+    {
+     "id": "m04-367-arb",
+     "time": "3:45–5:45 PM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Exam 2: arbitrage, state prices, DFA, behavioral (Q12, 14–16, 19)",
+     "detail": "State prices: solve 2q_E + q_S = 1.70 and q_E + 2q_S = 1.15 → q_E = 0.75, q_S = 0.20 (Q16). Risk-free = 1/(q_E + q_S) − 1 = 5.3% (Q15). Q19: an arbitrage is riskless and scalable, so a few well-funded traders can kill it even if most investors are unsophisticated. Q12 DFA: only 'SMB and HML have positive expected returns' (D). Q14: efficiency doesn't need error-free investors; idiosyncratic errors cancel (b, c)."
+    },
+    {
+     "id": "m04-374-ch12",
+     "time": "6:00–7:30 PM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Ch 12",
+     "detail": "15-minute concept check on Ch 11 first. Then read Ch 12 and rewrite the notes in plain words."
+    },
+    {
+     "id": "m04-367-ff",
+     "time": "8:00–9:30 PM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Exam 2: Fama-French (Q7, 9, 13)",
+     "detail": "Q7: 12.55 = 3 + 1.1×6.5 + b×(11.8 − 8.6) → b = 0.75. Q9: split at the medians; high book-to-market = value, low = growth; HML buys value, sells growth (a, c, d). Q13: out-of-sample and other-country evidence makes data snooping less likely. It doesn't prove risk or mispricing."
+    },
+    {
+     "id": "m04-374-ch12b",
+     "time": "10:00 PM–12:00 AM",
+     "course": "fin374c",
+     "hours": 2,
+     "title": "Ch 12 problems + 5 concept questions",
+     "detail": "That's all five chapters done."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "blocks": [
+    {
+     "id": "m05-374-mix",
+     "time": "12:30–2:30 PM",
+     "course": "fin374c",
+     "hours": 2,
+     "title": "Ch 10–12 closed-book problems + Ch 12 concept check",
+     "detail": "3 problems per chapter you found hard, no notes, then check. Anything you can't do gets parked."
+    },
+    {
+     "id": "m05-acc-s9",
+     "time": "3:00–5:00 PM",
+     "course": "acc326",
+     "hours": 2,
+     "title": "Session 9: equity method vs consolidation",
+     "detail": "Topic 12 deep dive (Ch 17)."
+    },
+    {
+     "id": "m05-367-bonds",
+     "time": "5:15–6:15 PM",
+     "course": "fin367",
+     "hours": 1,
+     "title": "Exam 2 bond misses (Q21–23, 27)",
+     "detail": "Q21: Treasuries can't default, but their price still drops below face when yields rise, so that's the NOT-correct one. Q22: long-bond supply cut with unchanged rate expectations → market segmentation. Q23: price the coupon bond at 4.5%, strip out the year-1 coupon at r1 = 4%, solve → r2 = 4.55%. Q27: grow each coupon at its reinvestment rate to maturity, add it up, then (FV/1,040)^(1/3) − 1 = 7.30%."
+    },
+    {
+     "id": "m05-367-funds",
+     "time": "6:30–8:00 PM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Exam 3: funds, fees, order book (Q1–3, 9)",
+     "detail": "Q1: A pays 3.5% once then 0.62%/yr, C pays 1.47%/yr; over 9 years A ends ~3.7% higher, since front loads hurt less the longer you hold. Q2: NAV is set at the close and 12b-1 fees count in the expense ratio (a, b). Q3: mgmt 1.75% × 465 = 8.14; incentive 18% × (465 − 441) = 4.32; total 12.46 → net (465 − 12.46)/420 − 1 = 7.75%. Q9: a limit sell fills against the best bids at or above its price, highest first → $31.88."
+    },
+    {
+     "id": "m05-re-run",
+     "time": "8:15–9:15 PM",
+     "course": "re358",
+     "hours": 1,
+     "title": "RE full run: Quiz 4, 5, 5B",
+     "detail": "Answer everything cold. Mark every miss."
+    },
+    {
+     "id": "m05-acc-s10",
+     "time": "9:30–11:00 PM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 10: pro formas + cash flow/deferred tax tie-ins",
+     "detail": "Topics 10–13."
+    },
+    {
+     "id": "m05-374-concepts",
+     "time": "11:15 PM–12:45 AM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Concept drill: Ch 8–12",
+     "detail": "Exam I points went on concept questions. Shuffle your 25 concept questions (5 per chapter) and answer them out loud. Rewrite any you fumble."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Night before FIN 374C. In bed by 2 AM.",
+   "blocks": [
+    {
+     "id": "m06-374-mixed",
+     "time": "12:00–2:00 PM",
+     "course": "fin374c",
+     "hours": 2,
+     "title": "Mixed textbook problems Ch 8–12",
+     "detail": "No notes first, then check."
+    },
+    {
+     "id": "m06-acc-s11",
+     "time": "2:15–3:15 PM",
+     "course": "acc326",
+     "hours": 1,
+     "title": "Session 11: derivatives + leases round 2",
+     "detail": "Fresh problems, no notes."
+    },
+    {
+     "id": "m06-367-options",
+     "time": "3:30–5:00 PM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Exam 3: option valuation + hedging (Q16–18, 22, 27)",
+     "detail": "Q16: intrinsic + time value; deferring the strike helps calls, hurts puts; out-of-the-money options DO have time value (a, b, d). Q17: the hedge ratio is shares per option, so 'a' is false (b, c, d). Q18: H = (Cu − Cd)/(Su − Sd) at each node → 0.929 up, 0 down. Q22: 20,000 ÷ 0.40 = write 50,000 calls (500 contracts). Q27: short futures to hedge a long position; futures with no exposure add risk; hedges work without holding to maturity (a, b, c)."
+    },
+    {
+     "id": "m06-re-math",
+     "time": "5:15–6:15 PM",
+     "course": "re358",
+     "hours": 1,
+     "title": "RE math-only drill",
+     "detail": "Every calculation question from Quiz 4, 5, 5B, from a blank page."
+    },
+    {
+     "id": "m06-374-mock",
+     "time": "8:00–10:00 PM",
+     "course": "fin374c",
+     "hours": 2,
+     "title": "75-min mock exam, then fix misses",
+     "detail": "Butler gives no practice exams, so build it from end-of-chapter problems + your concept questions. Time it at 75 minutes."
+    },
+    {
+     "id": "m06-374-sheet",
+     "time": "10:15–11:00 PM",
+     "course": "fin374c",
+     "hours": 0.75,
+     "title": "One-pager, then stop",
+     "detail": "Formulas + the concepts you fumbled. Then done for the night."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "note": "EXAM: FIN 374C 3:30–4:45 PM, GSB 2.122. Last class day.",
+   "blocks": [
+    {
+     "id": "m07-374-warm",
+     "time": "12:00–1:30 PM",
+     "course": "fin374c",
+     "hours": 1.5,
+     "title": "Warm-up only: mock misses + one-pager",
+     "detail": "Nothing new. Calculator + pencils."
+    },
+    {
+     "id": "m07-374-exam",
+     "kind": "exam",
+     "time": "3:30–4:45 PM",
+     "course": "fin374c",
+     "title": "FIN 374C Exam II · GSB 2.122",
+     "detail": "Ch 8–12. Paper + calculator."
+    },
+    {
+     "id": "m07-367-class",
+     "kind": "class",
+     "time": "5:00 PM",
+     "course": "fin367",
+     "title": "FIN 367 review class",
+     "detail": "Write down everything Zhang says is on the final."
+    },
+    {
+     "id": "m07-acc-s12",
+     "time": "9:00–11:00 PM",
+     "course": "acc326",
+     "hours": 2,
+     "title": "Session 12: timed practice exam #1",
+     "detail": "2 hours, calculator only. Grade it."
+    },
+    {
+     "id": "m07-367-cases",
+     "time": "11:15 PM–12:15 AM",
+     "course": "fin367",
+     "hours": 1,
+     "title": "Case flashcards: Harvard, DFA, Case 3",
+     "detail": "5 flashcards per case. Harvard + DFA cost you 4 midterm questions; Case 3 hasn't been tested yet."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "note": "Course evals close 11:59 PM.",
+   "blocks": [
+    {
+     "id": "m08-367-ex1",
+     "time": "11:00 AM–1:00 PM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Exam 1 full retake: timed (Version B)",
+     "detail": "Same questions, new order. 120 minutes, closed book. Target 25/30 (you had 15). Mark every miss for tonight."
+    },
+    {
+     "id": "m08-acc-s13",
+     "time": "1:00–2:30 PM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 13: practice exam #1 misses",
+     "detail": "Re-learn the weakest topic."
+    },
+    {
+     "id": "m08-367-ch24",
+     "time": "3:00–5:00 PM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Ch 24 performance evaluation + review-class notes",
+     "detail": "Sharpe, Treynor, Jensen's alpha, M², information ratio: what each measures and when to use it. Not on any midterm, so start from zero. Plus whatever Zhang flagged Monday."
+    },
+    {
+     "id": "m08-re-r2",
+     "time": "5:30–6:30 PM",
+     "course": "re358",
+     "hours": 1,
+     "title": "RE round 2: misses + math",
+     "detail": "Only the questions you've missed, then the math again."
+    },
+    {
+     "id": "m08-367-fix1",
+     "time": "8:00–9:30 PM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "Fix the Exam 1 retake misses",
+     "detail": "Redo each one cold until you can do it without the solution."
+    },
+    {
+     "id": "m08-evals",
+     "time": "9:30–10:00 PM",
+     "course": "other",
+     "hours": 0.5,
+     "title": "Course evals",
+     "detail": "Close 11:59 PM tonight."
+    },
+    {
+     "id": "m08-367-ex2",
+     "time": "10:00 PM–12:00 AM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Exam 2 full retake: timed (Version B or C)",
+     "detail": "New numbers, 120 minutes. Mark the misses."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "note": "RE final is noon tomorrow. In bed by 2 AM.",
+   "blocks": [
+    {
+     "id": "m09-acc-s14",
+     "time": "12:30–2:30 PM",
+     "course": "acc326",
+     "hours": 2,
+     "title": "Session 14: timed practice exam #2",
+     "detail": "2 hours."
+    },
+    {
+     "id": "m09-acc-s15",
+     "time": "2:45–3:45 PM",
+     "course": "acc326",
+     "hours": 1,
+     "title": "Session 15: fix misses + start the cheat-sheet list",
+     "detail": ""
+    },
+    {
+     "id": "m09-367-ex3",
+     "time": "4:00–6:00 PM",
+     "course": "fin367",
+     "hours": 2,
+     "title": "Exam 3 full retake: timed (Version B or C)",
+     "detail": "New numbers, 120 minutes. Mark the misses."
+    },
+    {
+     "id": "m09-367-fix",
+     "time": "7:00–8:00 PM",
+     "course": "fin367",
+     "hours": 1,
+     "title": "Fix the Exam 2 + 3 retake misses",
+     "detail": "Redo each one cold."
+    },
+    {
+     "id": "m09-re-last",
+     "time": "8:30–9:30 PM",
+     "course": "re358",
+     "hours": 1,
+     "title": "RE last full run",
+     "detail": "Quiz 4, 5, 5B. Drill only the ones you've missed before."
+    },
+    {
+     "id": "m09-367-hit",
+     "time": "9:45–10:45 PM",
+     "course": "fin367",
+     "hours": 1,
+     "title": "FIN 367 hit list: round 2",
+     "detail": "Anything you've missed twice. Then light night."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "note": "RE 358 FINAL 12–3 PM, GSB 3.130 / 3.138. Bed by 2:30 AM: doubleheader tomorrow.",
+   "blocks": [
+    {
+     "id": "m10-re-eval",
+     "time": "By 9:00 AM",
+     "course": "re358",
+     "hours": 0.25,
+     "title": "Upload RE 358 course eval proof",
+     "detail": "Due today."
+    },
+    {
+     "id": "m10-re-pre",
+     "time": "10:30–11:00 AM",
+     "course": "re358",
+     "hours": 0.5,
+     "title": "Quick pass on your RE miss list",
+     "detail": "Then head to GSB 3.130 / 3.138."
+    },
+    {
+     "id": "m10-re-exam",
+     "kind": "exam",
+     "time": "12:00–3:00 PM",
+     "course": "re358",
+     "title": "RE 358 Final · GSB 3.130 / 3.138",
+     "detail": "Uniform final."
+    },
+    {
+     "id": "m10-acc-s16",
+     "time": "4:30–6:30 PM",
+     "course": "acc326",
+     "hours": 2,
+     "title": "Session 16: write your 5x8 cheat sheet",
+     "detail": "Both sides: journal entries, formulas, the stuff you miss."
+    },
+    {
+     "id": "m10-367-sheet",
+     "time": "7:30–9:00 PM",
+     "course": "fin367",
+     "hours": 1.5,
+     "title": "FIN 367 formula sheet + rapid review",
+     "detail": "One page for the whole semester. Bring it only if the final allows notes (the midterms allowed 1, 2 and 3 pages)."
+    },
+    {
+     "id": "m10-acc-s17",
+     "time": "9:15–10:15 PM",
+     "course": "acc326",
+     "hours": 1,
+     "title": "Session 17: light confidence round",
+     "detail": "Problems you already know. Nothing new."
+    },
+    {
+     "id": "m10-367-hit",
+     "time": "10:30–11:30 PM",
+     "course": "fin367",
+     "hours": 1,
+     "title": "Exam 1 hit list: last pass",
+     "detail": "Then pack the bag and sleep."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "note": "Doubleheader: ACC 326 3:30–6:30 PM, FIN 367 7–10 PM.",
+   "blocks": [
+    {
+     "id": "m11-acc-s18",
+     "time": "12:00–1:30 PM",
+     "course": "acc326",
+     "hours": 1.5,
+     "title": "Session 18: warm-up",
+     "detail": "Read your card, do 3–4 problems you know."
+    },
+    {
+     "id": "m11-pack",
+     "kind": "class",
+     "time": "1:30–2:45 PM",
+     "course": "other",
+     "title": "Real lunch + pack",
+     "detail": "Financial calculator, 5x8 card, ID, snacks + water, FIN 367 formula sheet."
+    },
+    {
+     "id": "m11-acc-exam",
+     "kind": "exam",
+     "time": "3:30–6:30 PM",
+     "course": "acc326",
+     "title": "ACC 326 Final",
+     "detail": "UTC 4.102 / 4.104 / 4.110. Check the seating chart."
+    },
+    {
+     "id": "m11-367-skim",
+     "time": "6:35–6:55 PM",
+     "course": "fin367",
+     "hours": 0.33,
+     "title": "Snack + formula-sheet skim, walk to the room",
+     "detail": ""
+    },
+    {
+     "id": "m11-367-exam",
+     "kind": "exam",
+     "time": "7:00–10:00 PM",
+     "course": "fin367",
+     "title": "FIN 367 Final",
+     "detail": "Room TBA. Need 70%+. Last one."
+    }
+   ]
+  }
+ ]
+}

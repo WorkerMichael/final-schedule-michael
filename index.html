@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finals Plan · Dec 1–11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a sober research report / trading-desk planner.
+   IDEA: an analyst's exam-prep book: diagnostics up top, a dated ledger below.
+   PICTURE: the miss-map bars and the two-week ledger grid.
+   COLOUR and TYPE: paper white, ink, muted navy / oxblood / pine course inks. Source Serif 4 heads, IBM Plex Sans body.
+   LAYOUT: masthead, key-figure strip, today + diagnostic, full calendar. */
+:root{color-scheme:light dark;
+--bg:#f7f7f5;--card:#ffffff;--ink:#14171c;--muted:#5d636d;--line:#dcdde0;--soft:#eef0f2;--park:#a86b16;--rule:#14171c;
+--c-fin374c:#1f3f6e;--c-fin367:#8a2622;--c-re358:#2c5e4a;--c-sweep:#7a808a;--c-acc326:#5a3d73;--c-adv323:#86621c;--c-other:#7a808a}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#161a20;--ink:#e8eaee;--muted:#9aa1ab;--line:#2a2f38;--soft:#1e232b;--park:#d49a3a;--rule:#e8eaee;
+--c-fin374c:#7fa3d8;--c-fin367:#d9776d;--c-re358:#77b79a;--c-sweep:#8a909a;--c-acc326:#b39ad0;--c-adv323:#d2ad62;--c-other:#8a909a}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans",-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;overflow-x:clip}
+button{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:28px max(3vw,16px) 64px}
+.mast{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:12px}
+h1{font:700 34px/1.05 "Source Serif 4",Georgia,serif;letter-spacing:-.01em;margin:0}
+h2{font:600 19px/1.2 "Source Serif 4",Georgia,serif;margin:0 0 10px}
+.sub{color:var(--muted);margin-top:6px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));border:1px solid var(--line);background:var(--card);border-radius:4px;margin-top:18px}
+.strip>div{padding:14px 18px;border-left:1px solid var(--line);margin-left:-1px}
+.strip>div:first-child{border-left:0}
+.exam{border-top:3px solid var(--c)!important}
+.exam .name{font-weight:600}
+.exam .when{color:var(--muted);font-size:13px}
+.exam .cd{font:700 30px/1.1 "Source Serif 4",Georgia,serif;margin-top:6px}
+.exam .cd small{font:500 13px "IBM Plex Sans",sans-serif;color:var(--muted);margin-left:6px}
+.must{display:inline-block;font-size:11px;font-weight:600;border:1px solid var(--c-fin367);color:var(--c-fin367);border-radius:3px;padding:0 6px;margin-left:6px;vertical-align:1px}
+.prog .top{display:flex;justify-content:space-between;font-size:13px;gap:8px;color:var(--muted)}
+.prog .top b{color:var(--ink);font-weight:600}
+.track{height:4px;background:var(--soft);margin-top:8px;display:flex}
+.track i{display:block;height:100%;background:var(--c);transition:width .3s}
+.track i.half{opacity:.35}
+section{margin-top:26px}
+.two{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px;align-items:start}
+.dayhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:8px}
+.dayhead .big{font:700 22px/1.2 "Source Serif 4",Georgia,serif}
+.dayhead .hrs{color:var(--muted);font-size:13px}
+.note{border-left:3px solid var(--ink);padding:6px 10px;font-size:14px;margin:12px 0 4px;background:var(--soft)}
+.item{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.list .item:first-child{border-top:0}
+.chk{flex:none;width:22px;height:22px;border-radius:3px;border:1.5px solid var(--c);background:transparent;color:transparent;cursor:pointer;display:grid;place-items:center;font-size:13px;padding:0;line-height:1;margin-top:1px}
+.chk:focus-visible,.park:focus-visible,.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.s-done .chk{background:var(--c);color:#fff}
+.s-parked .chk{background:linear-gradient(135deg,var(--c) 50%,transparent 50%)}
+.flag{flex:none;width:22px;height:22px;border-radius:3px;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:700;font-size:12px;margin-top:1px}
+.body{flex:1}
+.meta{font-size:12.5px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tag{font-weight:600;color:var(--c)}
+.title{font-weight:600}
+.detail{color:var(--muted);font-size:14px;margin-top:3px;max-width:70ch}
+.s-done .title{text-decoration:line-through;opacity:.5}
+.s-done .detail{opacity:.5}
+.park{flex:none;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:3px;font-size:12px;padding:3px 9px;cursor:pointer;font-weight:500}
+.park:hover{border-color:var(--muted)}
+.s-parked .park{background:var(--park);color:#fff;border-color:var(--park)}
+.badge{font-size:10.5px;font-weight:600;border:1px solid var(--c);color:var(--c);border-radius:3px;padding:0 5px}
+.empty{color:var(--muted);font-size:14px;padding:6px 0}
+.side>.card+.card{margin-top:16px}
+.rules{margin:0;padding-left:18px;font-size:14px}
+.rules li{margin:6px 0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;background:var(--c);display:inline-block}
+/* diagnostic */
+.dx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+.dxh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:6px;gap:8px}
+.dxh b{font:700 17px "Source Serif 4",Georgia,serif;white-space:nowrap;flex:none}
+.dxh span{font-size:12.5px;color:var(--muted);text-align:right}
+.z{font-weight:600;color:var(--c-fin367)}
+.trow{padding:7px 0;border-top:1px solid var(--soft)}
+.trow:first-of-type{border-top:0}
+.tn{display:flex;justify-content:space-between;gap:8px;font-size:13.5px}
+.tn em{font-style:normal;color:var(--muted);white-space:nowrap}
+.bars{display:flex;gap:2px;margin:5px 0 3px}
+.bars i{height:7px;flex:1;max-width:18px;background:var(--soft)}
+.bars i.m{background:var(--c-fin367)}
+.bars i.t{background:repeating-linear-gradient(135deg,var(--muted) 0 2px,transparent 2px 4px)}
+.dxe{font-size:12.5px;color:var(--muted);margin:-2px 0 6px}
+.qs{font-size:12px;color:var(--muted)}
+.trow.ok .tn{color:var(--muted)}
+.dxnote{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}
+.dxnote p{margin:0;font-size:14px;border-left:3px solid var(--c-fin367);padding:2px 10px}
+/* calendar */
+.calhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.calhead h2{margin:0}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.dow{font-size:12px;font-weight:600;color:var(--muted);padding:6px 8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
+.cell{background:var(--card);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 9px;min-height:160px}
+.cell.off{background:transparent}
+.cell.off .dnum{color:var(--muted);opacity:.6}
+.cell.today{box-shadow:inset 0 0 0 2px var(--ink)}
+.dnum{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:14px}
+.dnum small{font-size:11.5px;color:var(--muted);font-weight:500}
+.hbar{display:flex;height:3px;background:var(--soft);margin:6px 0 4px}
+.hbar i{background:var(--c);display:block}
+.cell .item{padding:6px 0;gap:7px}
+.cell .item:first-of-type{border-top:0}
+.cell .chk,.cell .flag{width:16px;height:16px;font-size:10px;border-radius:2px}
+.cell .title{font-size:12.5px;font-weight:500;line-height:1.3;cursor:pointer}
+.cell .meta{font-size:11px;gap:5px}
+.cell .detail{display:none;font-size:12px}
+.cell .item.open .detail{display:block}
+.cell .park{font-size:10px;padding:0 5px}
+.cell .k-exam{background:var(--c);padding:6px 7px;color:#fff;margin:4px 0;border-top:0}
+.cell .k-exam .meta,.cell .k-exam .tag,.cell .k-exam .detail{color:#fff;opacity:.9}
+.cell .k-exam .badge{border-color:#fff;color:#fff}
+.cell .k-exam .flag{background:#fff;color:var(--c)}
+footer{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px;align-items:center}
+.syncdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--muted);margin-right:6px}
+.syncdot.ok{background:#2f7d4f}.syncdot.err{background:#b3261e}.syncdot.saving{background:var(--park)}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:3px;padding:7px 12px;cursor:pointer;font-size:13px;font-weight:500;min-height:36px}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+dialog{border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);max-width:480px;width:calc(100% - 32px);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+dialog input{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink);font:16px "IBM Plex Sans",sans-serif}
+dialog p{font-size:14px;color:var(--muted);margin:6px 0}
+.acts{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
+@media (max-width:980px){.dx{grid-template-columns:1fr}}
+@media (max-width:880px){
+  .cal{grid-template-columns:1fr}.dow,.cell.off{display:none}.cell{min-height:0}
+  .two{grid-template-columns:1fr}
+  .strip>div{padding:10px 12px}
+  .exam .cd{font-size:22px}.exam .cd small{display:block;margin:0}.exam .when{font-size:12px}.exam .name{font-size:13.5px}
+  .prog .top{flex-direction:column;gap:0}
+  h1{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){.track i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <h1>Finals Plan · Dec 1–11</h1>
+      <div class="sub" id="subline">Check off blocks as you finish them.</div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </header>
+
+  <div class="strip" id="exams"></div>
+  <div class="strip" id="progress"></div>
+
+  <section class="two">
+    <div class="card">
+      <div class="dayhead"><div class="big" id="todayLabel"></div><div class="hrs" id="todayHrs"></div></div>
+      <div id="todayNote"></div>
+      <div class="list" id="todayList"></div>
+      <div id="behindWrap" style="display:none">
+        <h2 style="margin-top:18px;font-size:16px">Carried over from earlier days</h2>
+        <div class="list" id="behindList"></div>
+      </div>
+    </div>
+    <div class="side">
+      <div class="card">
+        <h2>Parking lot <span id="parkCount" style="color:var(--muted);font-weight:400"></span></h2>
+        <div class="list" id="parkList"></div>
+      </div>
+      <div class="card">
+        <h2>Working rules</h2>
+        <ul class="rules" id="rules"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="dxWrap">
+    <div class="calhead"><h2>FIN 367 diagnostic: where the points went</h2><div class="legend"><span style="--c:var(--c-fin367)"><i></i>missed</span><span><i style="background:repeating-linear-gradient(135deg,var(--muted) 0 2px,transparent 2px 4px)"></i>ran out of time</span><span style="--c:var(--soft)"><i style="border:1px solid var(--line)"></i>correct</span></div></div>
+    <div class="card" id="dxTarget" style="font-size:14.5px"></div>
+    <div class="dx" id="dx"></div>
+    <div class="dxnote" id="dxNotes"></div>
+  </section>
+
+  <section>
+    <div class="calhead">
+      <h2>Full schedule</h2>
+      <div class="legend"><span>✓ done</span><span>Park = half-understood, revisit in a sweep</span><span>Tap a title for details</span></div>
+    </div>
+    <div class="cal" id="cal"></div>
+  </section>
+
+  <footer>
+    <div><span class="syncdot" id="syncDot"></span><span id="syncText">Checkmarks saved on this device</span></div>
+    <div style="display:flex;gap:8px"><button class="btn" id="syncBtn">Sync setup</button><button class="btn" id="resetBtn">Reset checkmarks</button></div>
+  </footer>
+</div>
+
+<dialog id="syncDlg">
+  <form method="dialog">
+    <h2 style="margin:0">Sync checkmarks across devices + reminders</h2>
+    <p>With sync on, every checkmark is saved to <code>progress.json</code> in your repo. Your phone and laptop stay in sync, and the reminders skip anything you've already finished.</p>
+    <p>Make a <b>fine-grained token</b> on GitHub: Settings → Developer settings → Fine-grained tokens → Only select repositories → this repo → Permissions: <b>Contents: Read and write</b>. Expiration: 30 days.</p>
+    <label for="fOwner">GitHub username</label><input id="fOwner" autocomplete="off">
+    <label for="fRepo">Repo name</label><input id="fRepo" autocomplete="off">
+    <label for="fToken">Token (stays in this browser only)</label><input id="fToken" type="password" autocomplete="off" placeholder="github_pat_…">
+    <p id="fMsg"></p>
+    <div class="acts">
+      <button class="btn" value="cancel">Close</button>
+      <button class="btn" id="fClear" type="button">Turn off sync</button>
+      <button class="btn primary" id="fSave" type="button">Save & test</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+const KEY='studyplan.v1', SKEY='studyplan.sync';
+const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+let plan=null, state={status:{},updated:0}, sync={owner:'',repo:'',token:''}, remoteSha=null, pushTimer=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+// Before 5 AM still counts as the previous day (you go to bed at 3–4 AM)
+const studyDay=()=>iso(new Date(Date.now()-5*3600e3));
+const fmt=s=>{const d=parse(s);return DOW[d.getDay()]+' '+(d.getMonth()+1)+'/'+d.getDate()};
+const col=c=>'var(--c-'+c+')';
+const isTask=b=>!b.kind||b.kind==='study';
+const st=id=>state.status[id]||'';
+function hrs(n){return (Math.round(n*10)/10)+'h'}
+
+function loadLocal(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.status)state=s}catch(e){}
+  try{const s=JSON.parse(localStorage.getItem(SKEY));if(s)sync=Object.assign(sync,s)}catch(e){}
+  if(!sync.owner){const h=location.hostname;if(h.endsWith('.github.io')){sync.owner=h.split('.')[0];const seg=location.pathname.split('/').filter(Boolean)[0];sync.repo=seg&&!seg.includes('.')?seg:h}}}
+function saveLocal(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function saveSync(){try{localStorage.setItem(SKEY,JSON.stringify(sync))}catch(e){}}
+
+function setStatus(id,val){
+  if(st(id)===val)delete state.status[id];else state.status[id]=val;
+  state.updated=Date.now();saveLocal();render();schedulePush();
+}
+
+function itemHTML(b,compact){
+  const s=st(b.id), c=plan.courses[b.course]||{name:b.course};
+  const kind=b.kind||'study';
+  let left;
+  if(kind==='exam')left='<div class="flag" title="Exam">!</div>';
+  else if(kind==='class')left='<div class="flag" title="Class" style="opacity:.6">•</div>';
+  else left='<button class="chk" data-act="done" aria-label="Mark done">✓</button>';
+  const right=kind==='study'||!b.kind?'<button class="park" data-act="parked" title="Half understood: park it and move on">Park</button>':'';
+  return '<div class="item s-'+(s||'todo')+' k-'+kind+'" data-id="'+esc(b.id)+'" style="--c:'+col(b.course)+'">'+left+
+    '<div class="body"><div class="meta"><span class="tag">'+esc(c.name)+'</span>'+
+    (kind==='exam'?'<span class="badge">EXAM</span>':'')+
+    '<span>'+esc(b.time||'')+'</span>'+(b.hours?'<span>'+hrs(b.hours)+'</span>':'')+
+    (compact&&b._date?'':'')+'</div>'+
+    '<div class="title" data-act="open">'+esc(b.title)+'</div>'+
+    (b.detail?'<div class="detail">'+esc(b.detail)+'</div>':'')+'</div>'+right+'</div>';
+}
+
+function render(){
+  if(!plan)return;
+  const today=studyDay(), days=plan.days, first=days[0].date, last=days[days.length-1].date;
+  // legend
+  $('legend').innerHTML=Object.entries(plan.courses).filter(([k])=>k!=='other').map(([k,c])=>'<span style="--c:'+col(k)+'"><i></i>'+esc(c.name)+'</span>').join('');
+  // exams
+  $('exams').innerHTML=plan.exams.map(e=>{
+    const diff=Math.round((parse(e.date)-parse(today))/864e5);
+    const cd=diff<0?'Done':diff===0?'Today':diff===1?'Tomorrow':diff+'<small>days out</small>';
+    return '<div class="exam" style="--c:'+col(e.course)+'"><div class="name">'+esc(e.label)+(e.must?'<span class="must">Target ≥ 70</span>':'')+'</div><div class="when">'+esc(e.when)+'</div><div class="cd">'+cd+'</div></div>';
+  }).join('');
+  // progress per course
+  const tot={},done={},half={};
+  days.forEach(d=>d.blocks.filter(isTask).forEach(b=>{if(b.course==='sweep'||b.course==='other')return;tot[b.course]=(tot[b.course]||0)+b.hours;
+    if(st(b.id)==='done')done[b.course]=(done[b.course]||0)+b.hours;else if(st(b.id)==='parked')half[b.course]=(half[b.course]||0)+b.hours;}));
+  $('progress').innerHTML=Object.keys(tot).map(k=>{const t=tot[k],d=done[k]||0,h=half[k]||0;
+    return '<div class="prog" style="--c:'+col(k)+'"><div class="top"><span>'+esc(plan.courses[k].full)+'</span><span><b>'+hrs(d)+'</b> / '+hrs(t)+'</span></div><div class="track"><i style="width:'+(d/t*100)+'%"></i><i class="half" style="width:'+(h/t*100)+'%"></i></div></div>'}).join('');
+  // today
+  let day=days.find(d=>d.date===today), label;
+  if(day)label='Today · '+fmt(day.date);
+  else if(today<first){day=days[0];label='Starts '+fmt(first)}
+  else{day=days[days.length-1];label='Plan finished: '+fmt(day.date)}
+  $('todayLabel').textContent=label;
+  const th=day.blocks.filter(isTask).reduce((a,b)=>a+(b.hours||0),0), tdone=day.blocks.filter(b=>isTask(b)&&st(b.id)==='done').reduce((a,b)=>a+b.hours,0);
+  $('todayHrs').textContent=hrs(tdone)+' of '+hrs(th)+' done';
+  $('todayNote').innerHTML=day.note?'<div class="note">'+esc(day.note)+'</div>':'';
+  $('todayList').innerHTML=day.blocks.map(b=>itemHTML(b,false)).join('');
+  // behind
+  const behind=[];days.forEach(d=>{if(d.date<today)d.blocks.forEach(b=>{if(isTask(b)&&b.course!=='sweep'&&b.course!=='other'&&!st(b.id))behind.push(Object.assign({},b,{time:fmt(d.date)+' · '+(b.time||'')}))})});
+  $('behindWrap').style.display=behind.length?'':'none';
+  $('behindList').innerHTML=behind.map(b=>itemHTML(Object.assign({},b,{detail:''}),false)).join('');
+  // parking lot
+  const parked=[];days.forEach(d=>d.blocks.forEach(b=>{if(st(b.id)==='parked')parked.push(Object.assign({},b,{time:fmt(d.date)}))}));
+  $('parkCount').textContent=parked.length?'('+parked.length+')':'';
+  $('parkList').innerHTML=parked.length?parked.map(b=>itemHTML(Object.assign({},b,{detail:''}),false)).join(''):'<div class="empty">Nothing parked. Stuck on something for 25 minutes? Hit Park and keep moving.</div>';
+  renderDx();
+  $('rules').innerHTML=(plan.rules||[]).map(r=>'<li>'+esc(r)+'</li>').join('');
+  // calendar: weeks Mon..Sun covering the range
+  const start=parse(first);const mon=new Date(start);mon.setDate(mon.getDate()-((mon.getDay()+6)%7));
+  const end=parse(last);const sun=new Date(end);sun.setDate(sun.getDate()+(7-sun.getDay())%7);
+  let html=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>'<div class="dow">'+d+'</div>').join('');
+  const byDate={};days.forEach(d=>byDate[d.date]=d);
+  for(let d=new Date(mon);d<=sun;d.setDate(d.getDate()+1)){
+    const k=iso(d),dd=byDate[k];
+    if(!dd){html+='<div class="cell off"><div class="dnum">'+MON[d.getMonth()]+' '+d.getDate()+'</div></div>';continue}
+    const tasks=dd.blocks.filter(isTask),h=tasks.reduce((a,b)=>a+(b.hours||0),0),dn=tasks.filter(b=>st(b.id)==='done').length;
+    const exam=dd.blocks.find(b=>b.kind==='exam');
+    const bar=dd.blocks.filter(b=>b.hours).map(b=>'<i style="--c:'+col(b.course)+';width:'+(b.hours/12*100)+'%;'+(st(b.id)==='done'?'':'opacity:.35')+'"></i>').join('');
+    html+='<div class="cell'+(k===today?' today':'')+(k<today?' past':'')+'"><div class="dnum"><span>'+DOW[d.getDay()]+' '+(d.getMonth()+1)+'/'+d.getDate()+'</span><small>'+(h?dn+'/'+tasks.length+' · '+hrs(h):'')+'</small></div>'+
+      '<div class="hbar">'+bar+'</div>'+dd.blocks.map(b=>itemHTML(b,true)).join('')+'</div>';
+  }
+  $('cal').innerHTML=html;
+}
+
+
+function renderDx(){
+  const D=plan.diagnostic; if(!D){$('dxWrap').style.display='none';return}
+  $('dxTarget').innerHTML='<b>Target.</b> '+esc(D.target)+' '+esc(D.policy||'');
+  $('dx').innerHTML=D.exams.map(e=>{
+    const diff=e.score-e.mean, z=diff/e.sd, correct=e.score/4;
+    const rows=e.topics.slice().sort((a,b)=>(b.missed.length-(b.timeout||[]).length)-(a.missed.length-(a.timeout||[]).length)||b.missed.length-a.missed.length).map(t=>{
+      const to=t.timeout||[];const bars=t.asked.map(q=>'<i class="'+(to.includes(q)?'t':t.missed.includes(q)?'m':'')+'"></i>').join('');
+      return '<div class="trow'+(t.missed.length?'':' ok')+'"><div class="tn"><span>'+esc(t.name)+'</span><em>'+t.missed.length+' of '+t.asked.length+(to.length?' not reached':' missed')+'</em></div><div class="bars">'+bars+'</div>'+
+        (t.missed.length?'<div class="qs">'+(to.length?'Not reached: ':'Missed: ')+t.missed.map(q=>'Q'+q).join(', ')+'</div>':'')+'</div>';
+    }).join('');
+    return '<div class="card"><div class="dxh"><b>'+esc(e.label)+'</b><span>'+e.score+'/120 · '+correct+' of 30 right<br>class mean '+e.mean+' · <span class="z">'+(diff>0?'+':'')+diff.toFixed(1)+' pts ('+z.toFixed(1)+' SD)</span> · version '+esc(e.version)+'</span></div>'+(e.note?'<div class="dxe">'+esc(e.note)+'</div>':'')+rows+'</div>';
+  }).join('');
+  $('dxNotes').innerHTML=(D.notes||[]).map(n=>'<p>'+esc(n)+'</p>').join('');
+}
+
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-act]');if(!a)return;
+  const it=a.closest('.item');if(!it)return;
+  const act=a.dataset.act;
+  if(act==='open'){it.classList.toggle('open');return}
+  setStatus(it.dataset.id,act);
+});
+
+// ---------- GitHub sync ----------
+function setSync(kind,msg){$('syncDot').className='syncdot '+(kind||'');
+  $('syncText').textContent=msg||(kind==='ok'?'Synced to GitHub: phone, laptop and reminders all see your checkmarks':kind==='saving'?'Saving…':kind==='err'?'Sync error (checkmarks still saved here)':'Checkmarks saved on this device only. Set up sync so reminders skip finished stuff')}
+const b64e=s=>btoa(unescape(encodeURIComponent(s)));
+const b64d=s=>decodeURIComponent(escape(atob(s.replace(/\s/g,''))));
+function gh(path,opts){opts=opts||{};const h={'Accept':'application/vnd.github+json'};if(sync.token)h.Authorization='Bearer '+sync.token;
+  if(opts.body)h['Content-Type']='application/json';
+  return fetch('https://api.github.com/repos/'+sync.owner+'/'+sync.repo+path,{method:opts.method||'GET',headers:h,body:opts.body,cache:'no-store'})}
+function merge(remote){
+  if(!remote)return;const rs=remote.status||{};const ru=remote.updated||0;
+  if(ru>(state.updated||0)){state={status:rs,updated:ru};saveLocal();render()}
+  else if((state.updated||0)>ru)schedulePush();
+}
+async function pull(){
+  try{
+    if(sync.owner&&sync.repo){const r=await gh('/contents/progress.json');
+      if(r.ok){const j=await r.json();remoteSha=j.sha;merge(JSON.parse(b64d(j.content)));if(sync.token)setSync('ok');}
+      else if(r.status===404&&sync.token)schedulePush();
+      else if(sync.token)setSync('err','Sync error '+r.status+': check the token');}
+    else{const r=await fetch('progress.json?t='+Date.now(),{cache:'no-store'});if(r.ok)merge(await r.json())}
+  }catch(e){}
+}
+function schedulePush(){if(!sync.token||!sync.owner)return;clearTimeout(pushTimer);pushTimer=setTimeout(push,1200)}
+async function push(){
+  setSync('saving');
+  const content=b64e(JSON.stringify({updated:state.updated,status:state.status},null,1)+'\n');
+  for(let i=0;i<3;i++){
+    try{
+      if(!remoteSha){const r=await gh('/contents/progress.json');if(r.ok)remoteSha=(await r.json()).sha}
+      const body={message:'progress: '+Object.values(state.status).filter(v=>v==='done').length+' done',content};
+      if(remoteSha)body.sha=remoteSha;
+      const r=await gh('/contents/progress.json',{method:'PUT',body:JSON.stringify(body)});
+      if(r.ok){remoteSha=(await r.json()).content.sha;setSync('ok');return}
+      if(r.status===409||r.status===422){remoteSha=null;continue}
+      setSync('err','Sync error '+r.status+(r.status===401||r.status===403?': token expired or missing write access':''));return;
+    }catch(e){setSync('err');return}
+  }
+  setSync('err');
+}
+$('syncBtn').onclick=()=>{$('fOwner').value=sync.owner||'';$('fRepo').value=sync.repo||'';$('fToken').value=sync.token||'';$('fMsg').textContent='';$('syncDlg').showModal()};
+$('fSave').onclick=async()=>{
+  sync={owner:$('fOwner').value.trim(),repo:$('fRepo').value.trim(),token:$('fToken').value.trim()};saveSync();
+  $('fMsg').textContent='Testing…';
+  try{const r=await gh('');const j=r.ok?await r.json():null;
+    if(r.ok&&j.permissions&&j.permissions.push){$('fMsg').textContent='Connected ✓ Syncing now.';remoteSha=null;await pull();schedulePush()}
+    else $('fMsg').textContent=r.ok?'Token can read but not write. Give it Contents: Read and write.':'Could not reach '+sync.owner+'/'+sync.repo+' ('+r.status+').';
+  }catch(e){$('fMsg').textContent='Network error.'}
+};
+$('fClear').onclick=()=>{sync.token='';saveSync();$('fToken').value='';$('fMsg').textContent='Sync off. Checkmarks stay on this device.';setSync('')};
+let armed=null;$('resetBtn').onclick=()=>{const b=$('resetBtn');
+  if(!armed){b.textContent='Tap again to clear all';armed=setTimeout(()=>{armed=null;b.textContent='Reset checkmarks'},3000);return}
+  clearTimeout(armed);armed=null;b.textContent='Reset checkmarks';state={status:{},updated:Date.now()};saveLocal();render();schedulePush()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();pull()}});
+setInterval(render,10*60e3);
+
+loadLocal();setSync(sync.token?'saving':'');
+fetch('schedule.json',{cache:'no-store'}).then(r=>r.json()).then(p=>{plan=p;render();pull()})
+  .catch(()=>{$('todayLabel').textContent='Could not load schedule.json'});
+})();
+</script>
+</body>
+</html>
